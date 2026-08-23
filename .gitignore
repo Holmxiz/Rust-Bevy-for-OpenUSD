@@ -1,0 +1,8 @@
+/target
+/assets/generated/runtime/
+/assets/source/Go2/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
